@@ -30,7 +30,7 @@ Tech Lead: Mentoring members and leading technical lectures on software architec
 
 Organizers: Managing event logistics and community outreach.
 
-📜 ## License
+## 📜 License
 Most projects within this organization are licensed under the MIT License. See individual repositories for specific licensing details.
 
 "Stay curious, keep building." – GDG Seneca Team
